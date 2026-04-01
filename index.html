@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For My Gudda ❤️</title>
+
+<style>
+body{
+font-family: Arial;
+text-align:center;
+background: linear-gradient(135deg,#ff758c,#ff7eb3);
+color:white;
+padding-top:80px;
+}
+
+button{
+padding:12px 25px;
+font-size:18px;
+margin:10px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+}
+
+#yes{
+background:#ff1744;
+color:white;
+}
+
+#no{
+background:#444;
+color:white;
+}
+
+#shayari{
+display:none;
+margin-top:30px;
+font-size:20px;
+}
+
+.heart{
+font-size:40px;
+animation:beat 1s infinite;
+}
+
+@keyframes beat{
+0%{transform:scale(1);}
+50%{transform:scale(1.3);}
+100%{transform:scale(1);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Gudda… gussa ho kya? 🥺</h1>
+<p>Please mujhe maaf kar do...</p>
+
+<button id="yes" onclick="showLove()">Yes ❤️</button>
+<button id="no" onclick="requestLove()">No 💔</button>
+
+<div id="shayari">
+
+<p>
+तुमसे नाराज़ होकर भी तुम्हें ही सोचते रहते हैं,  
+दिल की हर धड़कन में तुम्हारा ही नाम लेते हैं।  
+अगर मेरी किसी बात ने तुम्हें रंज दिया हो,  
+तो क़सम से… हम आज भी तुम्हारी मुस्कुराहट के ही तलबगार रहते हैं।
+</p>
+
+<p>
+तुम्हारी ख़ामोशी दिल पर अजीब सा असर करती है,  
+जैसे रूह से कोई रौशनी सी कम हो जाती है।  
+हमारी ख़ता बस इतनी थी कि तुम्हें समझ न सके,  
+वरना मोहब्बत तो आज भी तुमसे बेहिसाब है।
+</p>
+
+<p>
+ज़िंदगी की हर दुआ में तुम्हारा ही ज़िक्र आता है,  
+दिल हर पल बस तुम्हें ही चाहता है।  
+अगर तुम मुस्कुरा दो तो दुनिया मुकम्मल लगती है,  
+क्योंकि मेरी हर खुशी का रास्ता तुमसे होकर जाता है।
+</p>
+
+<div class="heart">❤️ ❤️ ❤️</div>
+<h2>I Love You Gudda</h2>
+
+</div>
+
+<script>
+
+let msgs=[
+"Plz mera gudda yes click kar do na 🥺",
+"Please jaan gussa mat raho… ek baar yes dabaa do ❤️",
+"Main dil se sorry bol raha hu… please maan jao 💔",
+"Gudda please ek baar yes click kar do 🙏"
+];
+
+let i=0;
+
+function requestLove(){
+alert(msgs[i]);
+i=(i+1)%msgs.length;
+}
+
+function showLove(){
+document.getElementById("shayari").style.display="block";
+}
+
+</script>
+
+</body>
+</html>
